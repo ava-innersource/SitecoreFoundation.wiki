@@ -21,6 +21,7 @@ There are 3 main Sitecore Data Source Containers:
 - Handlebar Container – Just maps fields of Sitecore Item to Expando Object for binding
 - Handlebar Collection – Will map selected Items and their referenced children (up to 3 levels deep only) to an Expando Item. Collection is addressable by “Items” key word
 - Handlebar Query – Will use a Sitecore query to fetch items to be bound. Collection is addressable by “Items” key word
+- Facet Container - Allows you to bind to any facet (OOB or Custom) to easily surface facet data.
 - There is also a JSON Rest Container that can bind any restful “get” url that you configure it to a template.
 
 **Syntactic Sugar**
