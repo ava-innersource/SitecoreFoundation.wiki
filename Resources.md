@@ -20,4 +20,5 @@ Optional
   * [Sitecore Instance Manager](https://marketplace.sitecore.net/modules/sitecore_instance_manager.aspx) 
   * Sitecore Rocks (optional)
 currently.
-
+* For DXF Tenant Testing: [Contoso Retail Data Warehouse](https://www.microsoft.com/en-us/download/details.aspx?id=18279)
+  (Note that you'll need to add a user ID/Update the Endpoint configuration for testing)
