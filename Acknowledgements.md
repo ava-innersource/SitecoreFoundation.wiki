@@ -14,6 +14,7 @@ Modules/Frameworks/Library Included in features:
 *  [Sitecore ACE Code Editor](https://github.com/michaellwest/sitecore-codeeditor)
 *  [Sitecore Composite Components](https://github.com/csteeg/BoC.Sitecore.CompositeComponents)
 *  [Rendering Components](https://github.com/jammykam/Rendering-Chrome-for-Sitecore-Components/)
+*  [Habitat](https://github.com/Sitecore/Habitat) For Gulp Scripts, Example for Unicorn, Serialization Approach.
 	
 Blog Posts Adapted into Features 
 *  [Tabbed Rendering Selector](https://www.cognifide.com/our-blogs/sitecore/sitecore-tabbed-select-a-rendering-dialog/)
@@ -21,7 +22,10 @@ Blog Posts Adapted into Features
 Libraries in Starter Kit (Sample Site)
 *  [Jquery](http://jquery.com/)
 *  [FastClick](https://github.com/ftlabs/fastclick)	
-	
+
+Tools
+* [Yeoman Helix Generator](https://www.npmjs.com/package/generator-helix)
+
 Libraries in Airspace (Sample Site)
 *  [Bootstrap v3.3.7](http://getbootstrap.com)
 *  [Font Awesome 4.2.0 by @davegandy](http://fontawesome.io)
