@@ -40,11 +40,15 @@ Please check the [[Resources](Resources)] page for the tools needed
 4. Restore Node.js modules: In an elevated privileges command prompt (started with **Run as administrator**), run **'npm install'** in the root of repository. Notes:
     * Make sure you have version 4+ of node.js [Download here](https://nodejs.org/)
     * You may want to use the **Node.JS command prompt** instead of the regular command prompt so that paths to Note.JS and other concerns are already set
+    * Also Run **'npm install -g windows-build-tools' (avoids python issue)
 5. Build and publish the solution using either:
     * Open an command window with elevated privileges and run **'gulp'** in the root of repository. 
     * Use Visual Studio:
         * Open **Visual Studio 2015** in administrator mode by right-clicking on its icon and selecting **Run as administrator**.
         * Open the SitecoreFoundation solution.
+        * Configure the Sitecore Nuget Feed in your nuget package 
+ configuration (https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecore_public_nuget_packages_faq)
+
         * Open the **Visual Studio 2015** Task Runner Explorer pane (**View** | **Other Windows** | **Task Runner Explorer**).
         * Switch to "Solution 'Habitat'"
         * Run the "default" task
