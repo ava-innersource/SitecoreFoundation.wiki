@@ -24,7 +24,7 @@ Please check the [[Resources](Resources)] page for the tools needed
 
 1. **Clone** this repository to your local file system.
 2. *(optional)* Configure your settings if you are using settings other than the defaults:  
-    * The default settings for Habitat are 
+    * The default settings for Sitecore Foundation are 
         * URL: **http://sf.dev.local/** 
         * Location: **C:\Websites\sf.dev.local\**     
     * To change the standard location of the source files, website files and website URL, modify the following files: 
