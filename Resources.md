@@ -6,7 +6,8 @@ Required
   * Extension: Web Compiler
   * Extension: EditorConfig
 * Package management: 
-  * NuGet, 
+  * NuGet
+    * [Sitecore NuGet Feed must be configured](https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecore_public_nuget_packages_faq)
   * [Node (npm)](https://nodejs.org/) 
   * [Bower](https://www.bower.io/)
   * [Windows Build Tools (npm package)](https://www.npmjs.com/package/windows-build-tools)
