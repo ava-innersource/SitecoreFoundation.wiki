@@ -9,6 +9,7 @@ Required
   * NuGet, 
   * [Node (npm)](https://nodejs.org/) 
   * [Bower](https://www.bower.io/)
+  * [Windows Build Tools (npm package)](https://www.npmjs.com/package/windows-build-tools)
 * [Sitecore Data Exchange Framework](https://dev.sitecore.net/Downloads/Data_Exchange_Framework/1x/Data_Exchange_Framework_1_4.aspx) - Prereq 1.4 
   * For DB Tenant Testing: [Contoso Retail DW](https://www.microsoft.com/en-us/download/details.aspx?id=18279)
 * Build scripts: [Gulp](http://gulpjs.com/)
