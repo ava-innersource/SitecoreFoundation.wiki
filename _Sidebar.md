@@ -5,6 +5,7 @@
 **Introduction**
 - [[Getting Started]]
 - [[Resources]]
+- [[Supported Versions and Branches]]
 - [[Acknowledgements]]
 
 **Feature Guide**
