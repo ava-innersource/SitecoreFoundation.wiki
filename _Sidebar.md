@@ -6,6 +6,7 @@
 - [[Getting Started]]
 - [[Resources]]
 - [[Supported Versions and Branches]]
+- [[Sitecore Foundation for SxA]]
 - [[Acknowledgements]]
 
 **Feature Guide**
