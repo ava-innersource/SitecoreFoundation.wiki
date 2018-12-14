@@ -37,6 +37,9 @@ Please check the [[Resources](Resources)] page for the tools needed
     * Please note that the Sitecore executable installer does not support periods in the domain name and therefore if you are installing using this, please change the default domain (see step 2).
     * SitecoreFoundation requires:
         * [**Sitecore Experience Platform 8.2 Update 4**](https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform/82/Sitecore_Experience_Platform_82_Update1.aspx) in Experience Platform or [Experience Management](https://doc.sitecore.net/sitecore_experience_platform/setting_up__maintaining/experience_management/experience_management_an_overview) mode
+
+Note that there are separate branches that support Sitecore 9 and Sitecore 9.1. 
+
 4. Restore Node.js modules: In an elevated privileges command prompt (started with **Run as administrator**), run **'npm install'** in the root of repository. Notes:
     * Make sure you have version 4+ of node.js [Download here](https://nodejs.org/)
     * You may want to use the **Node.JS command prompt** instead of the regular command prompt so that paths to Note.JS and other concerns are already set
