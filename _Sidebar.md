@@ -7,6 +7,7 @@
 - [[Resources]]
 - [[Supported Versions and Branches]]
 - [[Sitecore Foundation for SxA]]
+- [[Layer and Sitecore Dependencies]]
 - [[Acknowledgements]]
 
 **Feature Guide**
